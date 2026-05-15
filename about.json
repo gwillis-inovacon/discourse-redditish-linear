@@ -2,7 +2,7 @@
   "about_url": null,
   "license_url": null,
   "assets": {},
-  "name": "redditish",
+  "name": "Redditish Linear",
   "modifiers": {
     "serialize_topic_excerpts": true,
     "topic_thumbnail_sizes": [
@@ -12,7 +12,22 @@
       ]
     ]
   },
-  "color_schemes": {},
+  "color_schemes": {
+    "Linear Dark": {
+      "primary": "f7f8f8",
+      "secondary": "08090a",
+      "tertiary": "5e6ad2",
+      "quaternary": "7170ff",
+      "header_background": "0f1011",
+      "header_primary": "f7f8f8",
+      "highlight": "5e6ad2",
+      "selected": "191a1b",
+      "hover": "191a1b",
+      "danger": "e45735",
+      "success": "27a644",
+      "love": "7170ff"
+    }
+  },
   "components": [
     "https://github.com/discourse/discourse-full-width-component.git",
     "https://github.com/discourse/discourse-header-search.git"
